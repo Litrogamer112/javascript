@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Blood Donor & Finder</title>
+	<link rel="stylesheet" href="index.css">
+</head>
+<body>
+	<div class="container">
+		<h1>Blood Donor & Finder</h1>
+
+		<section class="card">
+			<h2>Register as Donor</h2>
+			<form id="donorForm">
+				<input id="name" placeholder="Full name" required />
+				<input id="bloodGroup" placeholder="Blood group (e.g. A+, O-)" required />
+				<input id="phone" placeholder="Phone number" required />
+				<input id="city" placeholder="City" />
+				<input id="lastDonationDate" type="date" />
+				<button type="submit">Register Donor</button>
+			</form>
+			<div id="registerMsg" class="msg"></div>
+		</section>
+
+		<section class="card">
+			<h2>Find Donors</h2>
+			<div class="searchRow">
+				<input id="searchGroup" placeholder="Blood group (A+, O-)" />
+				<input id="searchCity" placeholder="City (optional)" />
+				<button id="searchBtn">Search</button>
+			</div>
+			<div id="results"></div>
+		</section>
+	</div>
+
+	<script src="srcipt.js"></script>
+</body>
+</html>
